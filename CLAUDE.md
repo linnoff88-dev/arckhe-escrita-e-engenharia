@@ -1,11 +1,11 @@
 # CLAUDE.md — escrita-e-engenharia
 
-Kit público (inematds/escrita-e-engenharia): 8 técnicas de escrita + 9 soluções de engenharia. Python 3 puro, sem dependências; nenhuma IA é chamada pelo kit.
+Kit público (linnoff88-dev/escrita-e-engenharia): 8 técnicas de escrita + 9 soluções de engenharia. Python 3 puro, sem dependências; nenhuma IA é chamada pelo kit.
 
 - Testes: `python3 -m unittest -q` (tem que dar OK). Mudou o checador ou um exemplo/modelo → rodar os testes, inclusive EN/ES.
 - Fonte das técnicas: `kit/checar_prompt.py` (rótulos PT/EN/ES). Modelo/exemplos traduzidos têm que dar 8/8 no checador.
 - Guia: `guia/index.html` (PT, fonte) + `guia/en/` + `guia/es/`. Dentro de `<pre>` só comentário se traduz. Pages por Actions.
-- Sem fonte de terceiros (nada de autor, vídeo, comunidade). Commits: autor inematds <inematds@gmail.com>.
+- Sem fonte de terceiros (nada de autor, vídeo, comunidade). Commits: autor linnoff88-dev <linnoff88-dev@gmail.com>.
 
 ## Self-learning
 

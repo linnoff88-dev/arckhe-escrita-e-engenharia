@@ -1,6 +1,6 @@
 # Writing and Engineering — prompt with proof
 
-[![Prompt with proof](guia/assets/banner-en.jpg)](https://inematds.github.io/escrita-e-engenharia/guia/en/)
+[![Prompt with proof](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ This kit teaches you to write requests for AI (the “prompt”) in a way that m
 
 ## 📖 User guide
 
-Complete guide (landing page + step-by-step instructions): **https://inematds.github.io/escrita-e-engenharia/guia/en/**
+Complete guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/
 
 ## The 8 writing techniques
 
@@ -40,7 +40,7 @@ Complete guide (landing page + step-by-step instructions): **https://inematds.gi
 ## Quick start
 
 ```bash
-git clone https://github.com/inematds/escrita-e-engenharia.git
+git clone https://github.com/linnoff88-dev/escrita-e-engenharia.git
 cd escrita-e-engenharia
 python3 -m unittest -q                              # 47 tests, OK
 python3 kit/checar_prompt.py exemplos/en/antes.md --idioma en      # score: 0/8
@@ -66,4 +66,4 @@ Claude Code skill: `cp -r skill/revisar-prompt ~/.claude/skills/`.
 
 ## License
 
-MIT. Free kit from [INEMA.CLUB](https://inema.club).
+MIT. Free kit from [ARCKHÉ AI](https://ARCKHÉ AI).

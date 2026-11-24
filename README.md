@@ -1,4 +1,4 @@
-﻿# Escrita e Engenharia â€” prompt com prova
+# Escrita e Engenharia â€” prompt com prova
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -6,7 +6,7 @@
 </div>
 
 
-[![Prompt com prova](guia/assets/banner.jpg)](https://inematds.github.io/escrita-e-engenharia/guia/)
+[![Prompt com prova](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
 
 **ðŸ‡§ðŸ‡· [PortuguÃªs](README.md) Â· ðŸ‡ºðŸ‡¸ [English](README.en.md) Â· ðŸ‡ªðŸ‡¸ [EspaÃ±ol](README.es.md)**
 
@@ -16,7 +16,7 @@ Este kit ensina a escrever pedidos para a IA (o â€œpromptâ€) de um jeit
 
 ## ðŸ“– Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/escrita-e-engenharia/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
 
 ## As 8 tÃ©cnicas de escrita
 
@@ -46,7 +46,7 @@ Guia completo (landing + passo a passo): **https://inematds.github.io/escrita-e-
 ## Uso rÃ¡pido
 
 ```bash
-git clone https://github.com/inematds/escrita-e-engenharia.git
+git clone https://github.com/linnoff88-dev/escrita-e-engenharia.git
 cd escrita-e-engenharia
 python3 -m unittest -q                              # 47 testes, OK
 python3 kit/checar_prompt.py exemplos/antes.md      # nota: 0/8
@@ -72,7 +72,7 @@ Skill para o Claude Code: `cp -r skill/revisar-prompt ~/.claude/skills/`.
 
 ## LicenÃ§a
 
-MIT. Kit grÃ¡tis do [INEMA.CLUB](https://inema.club).
+MIT. Kit grÃ¡tis do [ARCKHÉ AI](https://ARCKHÉ AI).
 
 ---
 
