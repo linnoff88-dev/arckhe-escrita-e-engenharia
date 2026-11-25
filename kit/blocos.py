@@ -1,4 +1,4 @@
-"""Leitor de blocos que chegam aos pedaços (solução 3) e palco que troca só o que mudou (solução 4).
+"""Leitor de blocos que chegam aos pedaços (soluçêo 3) e palco que troca só o que mudou (soluçêo 4).
 
 Formato que o modelo escreve, e nada mais:
 
@@ -48,7 +48,7 @@ class LeitorBlocos:
         return eventos
 
     def fim(self) -> list[Evento]:
-        """Fim do fluxo: processa a última linha sem quebra. Bloco sem ##FIM é descartado (não executa pela metade)."""
+        """Fim do fluxo: processa a última linha sem quebra. Bloco sem ##FIM é descartado (nêo executa pela metade)."""
         eventos = self._linha(self._resto) if self._resto else []
         self._resto = ""
         self._aberto = None
@@ -86,7 +86,7 @@ class LeitorBlocos:
 
 @dataclass
 class Palco:
-    """Guarda os blocos por nome. Mandar o mesmo nome de novo SUBSTITUI só aquele bloco (solução 4).
+    """Guarda os blocos por nome. Mandar o mesmo nome de novo SUBSTITUI só aquele bloco (soluçêo 4).
 
     `textos` junta as palavras que cada bloco declara (linhas 'TEXTO: ...'), como quando a imagem final
     precisa receber a grafia exata. Bloco trocado esquece os textos antigos.
@@ -116,7 +116,7 @@ class Palco:
 def consertar(nome: str, gerar, executar, tentativas: int = 2):
     """Roda um bloco; se falhar, pede o bloco de novo com o erro, no máximo `tentativas` vezes, e segue sem ele.
 
-    gerar(nome, erro|None) -> Bloco      executar(Bloco) -> None (levanta exceção se falhar)
+    gerar(nome, erro|None) -> Bloco      executar(Bloco) -> None (levanta exceçêo se falhar)
     Devolve (bloco|None, consertos_usados). Nunca refaz o trabalho inteiro por causa de um bloco.
     """
     erro = None

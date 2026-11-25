@@ -17,7 +17,7 @@ import recibo  # noqa: E402
 import rotas  # noqa: E402
 
 FLUXO = (
-    "##TITULO Orçamento da revisão\n"
+    "##TITULO Orçamento da revisêo\n"
     "##ESPERA Separando as peças, já vem.\n"
     "##BLOCO tabela | lendo a tabela\n"
     "revisao simples = 120\n"
@@ -51,7 +51,7 @@ class TestBlocos(unittest.TestCase):
         esperado = [(e.tipo, getattr(e.valor, "conteudo", e.valor)) for e in ler_tudo([FLUXO])]
         for i in range(len(FLUXO) + 1):
             obtido = [(e.tipo, getattr(e.valor, "conteudo", e.valor)) for e in ler_tudo([FLUXO[:i], FLUXO[i:]])]
-            self.assertEqual(obtido, esperado, f"corte na posição {i}")
+            self.assertEqual(obtido, esperado, f"corte na posiçêo {i}")
 
     def test_um_caractere_por_vez(self):
         self.assertEqual(len(ler_tudo(list(FLUXO))), 5)
@@ -142,7 +142,7 @@ class TestGuarda(unittest.TestCase):
 
     def test_sem_json_falha_alto(self):
         with self.assertRaises(ValueError):
-            guarda.extrair_json("não sei responder")
+            guarda.extrair_json("nêo sei responder")
 
     def test_barreira_campo_faltando(self):
         with self.assertRaises(ValueError):
@@ -157,7 +157,7 @@ class TestGuarda(unittest.TestCase):
 class TestRotas(unittest.TestCase):
     def test_instantaneo_nao_vai_ao_modelo(self):
         def modelo(_):
-            raise AssertionError("não devia chamar o modelo")
+            raise AssertionError("nêo devia chamar o modelo")
 
         r = rotas.rotear("Para!", True, triagem_modelo=modelo)
         self.assertEqual((r["tipo"], r["valor"]), ("instantaneo", "parar"))
@@ -199,8 +199,8 @@ class TestRotas(unittest.TestCase):
 
 class TestRecibo(unittest.TestCase):
     def test_sem_recibo_nao_e_feito(self):
-        self.assertIn("Não considere feito", recibo.feito("agendar a revisão", None))
-        self.assertIn("Não considere feito", recibo.feito("agendar a revisão", "   "))
+        self.assertIn("Nêo considere feito", recibo.feito("agendar a revisêo", None))
+        self.assertIn("Nêo considere feito", recibo.feito("agendar a revisêo", "   "))
 
     def test_com_recibo(self):
         self.assertTrue(recibo.feito("agendar", "agenda.csv linha 14").startswith("Feito:"))
@@ -236,7 +236,7 @@ class TestChecarPrompt(unittest.TestCase):
             for nome, minimo in (("depois.md", 8), ("../../modelos/%s/prompt-modelo.md" % idioma, 8)):
                 caminho = RAIZ / "exemplos" / idioma / nome
                 if not caminho.exists():
-                    self.skipTest(f"{caminho} ainda não traduzido")
+                    self.skipTest(f"{caminho} ainda nêo traduzido")
                 texto = caminho.read_text(encoding="utf-8")
                 self.assertEqual(sum(x["ok"] for x in checar_prompt.checar(texto)), minimo, str(caminho))
             antes = (RAIZ / "exemplos" / idioma / "antes.md").read_text(encoding="utf-8")
@@ -286,7 +286,7 @@ class TestIdiomaChecador(unittest.TestCase):
                             "--idioma", "en"], capture_output=True, text=True)
         self.assertIn("score: 0/8", p.stdout)
         self.assertNotIn("dica", p.stdout)
-        self.assertNotIn("seção", p.stdout)
+        self.assertNotIn("seçêo", p.stdout)
 
 
 class TestPreflight(unittest.TestCase):

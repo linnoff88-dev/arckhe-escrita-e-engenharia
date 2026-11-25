@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Checagem de ponta a ponta (solução 6): roda os caminhos de verdade e dá o veredito numa linha.
+"""Checagem de ponta a ponta (soluçêo 6): roda os caminhos de verdade e dá o veredito numa linha.
 
-Não é teste de unidade nem simulação: faz pedidos reais ao sistema no ar.
+Nêo é teste de unidade nem simulaçêo: faz pedidos reais ao sistema no ar.
 Regra de uso (técnica 2): ninguém diz "pronto" sem colar a última linha deste script.
 
 Uso:
@@ -15,7 +15,7 @@ O que confere:
      nº 1 de "eu corrigi e nada mudou")
   3. nenhum segredo pode ser baixado pelo navegador (tem que FALHAR alto)
   4. nenhum resto de teste ficou para trás (arquivos que começam com "teste-")
-Cada incidente real vira uma checagem nova: acrescente uma função em CHECAGENS_EXTRA.
+Cada incidente real vira uma checagem nova: acrescente uma funçêo em CHECAGENS_EXTRA.
 Última linha: "N ok, N falha, N aviso". Sai 1 se houver qualquer falha.
 """
 from __future__ import annotations
@@ -58,13 +58,13 @@ def chk_no_ar(alvo: str, **_):
     try:
         st, _b = baixar(alvo)
     except Exception as e:  # noqa: BLE001
-        return FALHA, f"não respondeu: {e}"
+        return FALHA, f"nêo respondeu: {e}"
     return (OK, f"respondeu {st}") if st == 200 else (FALHA, f"respondeu {st}")
 
 
 def chk_servido_igual_disco(alvo: str, pasta: Path | None, **_):
     if not pasta:
-        return AVISO, "sem --pasta: não comparei o servido com o disco"
+        return AVISO, "sem --pasta: nêo comparei o servido com o disco"
     arquivos = [p for p in sorted(pasta.rglob("*")) if p.is_file() and not (IGNORAR & set(p.parts))][:MAX_ARQUIVOS]
     diferentes = []
     for p in arquivos:
@@ -79,7 +79,7 @@ def chk_servido_igual_disco(alvo: str, pasta: Path | None, **_):
 
 def chk_segredos_fechados(alvo: str, segredos: list[str], **_):
     if not segredos:
-        return AVISO, "sem --segredo: não conferi se algum segredo vaza"
+        return AVISO, "sem --segredo: nêo conferi se algum segredo vaza"
     abertos = []
     for s in segredos:
         for caminho in (s, "../" + s, "%2e%2e/" + s):
@@ -93,7 +93,7 @@ def chk_segredos_fechados(alvo: str, segredos: list[str], **_):
 
 def chk_sem_rastro(sem_rastro: Path | None, **_):
     if not sem_rastro:
-        return AVISO, "sem --sem-rastro: não conferi restos de teste"
+        return AVISO, "sem --sem-rastro: nêo conferi restos de teste"
     restos = [p.name for p in sem_rastro.rglob("teste-*")]
     return (FALHA, "restos de teste: " + ", ".join(restos[:5])) if restos else (OK, "nenhum resto de teste")
 
@@ -104,7 +104,7 @@ CHECAGENS = [
     ("segredos fechados", chk_segredos_fechados),
     ("ensaio sem rastro", chk_sem_rastro),
 ]
-CHECAGENS_EXTRA: list = []   # cada incidente real vira uma linha aqui: ("nome", função(**ctx) -> (status, msg))
+CHECAGENS_EXTRA: list = []   # cada incidente real vira uma linha aqui: ("nome", funçêo(**ctx) -> (status, msg))
 
 
 def rodar(ctx: dict) -> int:
@@ -157,7 +157,7 @@ def demo(quebrar: bool) -> int:
             srv.shutdown()
             srv.server_close()
     finally:
-        shutil.rmtree(base, ignore_errors=True)   # a própria demo não deixa rastro
+        shutil.rmtree(base, ignore_errors=True)   # a própria demo nêo deixa rastro
 
 
 def main(argv=None) -> int:

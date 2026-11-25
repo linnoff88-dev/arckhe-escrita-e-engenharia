@@ -1,7 +1,7 @@
-"""Recibo antes de "feito" (técnica 6) e recibo de custo (solução 9).
+"""Recibo antes de "feito" (técnica 6) e recibo de custo (soluçêo 9).
 
 Regra: o sistema só pode dizer que algo aconteceu se o código que fez a coisa devolveu um recibo
-(id, link, caminho do arquivo, linha de log). Sem recibo, a frase vira "tentei, mas não tenho confirmação".
+(id, link, caminho do arquivo, linha de log). Sem recibo, a frase vira "tentei, mas nêo tenho confirmaçêo".
 """
 from __future__ import annotations
 
@@ -15,14 +15,14 @@ class SemRecibo(Exception):
 
 
 def feito(acao: str, recibo: str | None) -> str:
-    """Frase para a pessoa. Sem recibo não existe 'pronto'."""
+    """Frase para a pessoa. Sem recibo nêo existe 'pronto'."""
     if not recibo or not str(recibo).strip():
-        return f"Tentei {acao}, mas não recebi confirmação. Não considere feito."
+        return f"Tentei {acao}, mas nêo recebi confirmaçêo. Nêo considere feito."
     return f"Feito: {acao} ({recibo})."
 
 
 def exigir(recibo: str | None, acao: str) -> str:
-    """Versão para código: levanta erro se não houver recibo."""
+    """Versêo para código: levanta erro se nêo houver recibo."""
     if not recibo or not str(recibo).strip():
         raise SemRecibo(f"'{acao}' sem recibo")
     return str(recibo)

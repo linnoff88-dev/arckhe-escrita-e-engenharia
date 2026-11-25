@@ -1,7 +1,7 @@
-"""Resposta imediata, trabalho depois (solução 1) e status durante a espera (solução 2).
+"""Resposta imediata, trabalho depois (soluçêo 1) e status durante a espera (soluçêo 2).
 
 Cada frase da pessoa passa primeiro por:
-  1. COMANDOS INSTANTÂNEOS — não vão ao modelo (parar, desfazer, mostrar). Respondem em milissegundos.
+  1. COMANDOS INSTANTÂNEOS — nêo vêo ao modelo (parar, desfazer, mostrar). Respondem em milissegundos.
   2. TRIAGEM — decide em qual das 4 rotas a frase cai e devolve UMA frase curta para responder já:
        mudar     → altera o trabalho aberto (só a parte que muda)
        conversar → pergunta ou comentário sobre o trabalho aberto
@@ -10,7 +10,7 @@ Cada frase da pessoa passa primeiro por:
 O trabalho pesado roda depois, e enquanto roda a pessoa recebe uma frase de espera a cada ESPERA_S segundos.
 
 A triagem aqui é por regras (funciona sem IA, serve de reserva). Para usar um modelo, passe
-`triagem_modelo`: uma função que recebe a frase e devolve {"rota": ..., "resposta": ...} — e passe o
+`triagem_modelo`: uma funçêo que recebe a frase e devolve {"rota": ..., "resposta": ...} — e passe o
 resultado pela guarda.barreira antes de confiar.
 """
 from __future__ import annotations
@@ -69,7 +69,7 @@ def triagem_regras(frase: str, trabalho_aberto: bool) -> dict:
     elif not trabalho_aberto:
         rota = "outro"
     elif re.search(_PALAVRAS["mudar"], f):
-        rota = "mudar"          # "aumenta a sala e me diz o tamanho?" é mudança, não conversa
+        rota = "mudar"          # "aumenta a sala e me diz o tamanho?" é mudança, nêo conversa
     elif re.search(_PALAVRAS["conversar"], f):
         rota = "conversar"
     else:

@@ -2,7 +2,7 @@
 """Roda um comando e desenha a saída como uma janela de terminal (PNG), para o guia e o vídeo.
 
 Uso: python3 ferramentas/print_terminal.py saida.png "titulo da janela" -- comando args...
-Precisa de Pillow (pip install pillow). Fonte: DejaVu Sans Mono (padrão no Linux).
+Precisa de Pillow (pip install pillow). Fonte: DejaVu Sans Mono (padrêo no Linux).
 """
 import subprocess
 import sys
