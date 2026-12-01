@@ -1,6 +1,6 @@
 # Escrita e Engenharia — prompt com prova
 
-[![Prompt com prova](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/guia/)
+[![Prompt com prova](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/guia/index.html)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -66,4 +66,4 @@ Skill para o Claude Code: `cp -r skill/revisar-prompt ~/.claude/skills/`.
 
 ## Licença
 
-MIT. Kit grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia).
+MIT. Kit grátis do [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/guia/index.html).
