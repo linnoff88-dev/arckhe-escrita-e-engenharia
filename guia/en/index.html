@@ -1,26 +1,27 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Writing and Engineering — Prompt with Proof: 8 Techniques + 9 Solutions</title>
 <meta name="description" content="Free toolkit: 8 prompt-writing techniques and 9 engineering solutions so AI only says “done” when it shows proof. Includes a copyable template, exercises, a prompt scorer, and Python code.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     --ok:#4ade80; --no:#f87171;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     --ok:#15803d; --no:#b91c1c;
     color-scheme:light;
   }
@@ -53,7 +54,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:.95rem}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora;border:none;cursor:pointer;font-size:.95rem}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:1540px){nav .links a.sec.opt{display:none}}
   @media(max-width:1100px){nav .links a.sec{display:none}}
@@ -91,7 +92,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere;font-size:.9em}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -171,7 +172,7 @@
     <a class="sec" href="#tecnico">Toolkit (technical)</a>
     <span class="lang"><a href="../">PT</a><a class="on" href="./">EN</a><a href="../es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Toggle theme" title="Toggle theme">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/escrita-e-engenharia" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-escrita-e-engenharia" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -187,14 +188,14 @@
         <a class="btn ghost" href="#modelo">Copy the template</a>
       </div>
     </div>
-    <figure><img src="../assets/banner-en.jpg" alt="Banner: Prompt with proof — 8 writing techniques and 9 engineering solutions"></figure>
+    <figure><img src="../assets/../capa/capa.png" alt="Banner: Prompt with proof — 8 writing techniques and 9 engineering solutions"></figure>
   </div>
 </header>
 
 <section id="resumo" class="resumo"><div class="wrap">
   <span class="chip">In short</span>
   <p>This toolkit teaches you to write requests for AI (the “prompt”) in a way that makes the AI <strong>prove</strong> what it did instead of just saying “done.” It includes 8 writing techniques anyone can use with ChatGPT, Claude, or Gemini, and 9 engineering solutions for people building AI agents and apps. You get a copyable request template, exercises, a scorer that rates your request from 0 to 8, and Python code for the solutions. Just read the techniques to use them; the scorer and code require Python 3.</p>
-  <figure class="bigfig"><img src="../assets/banner-grade-en.jpg" alt="The toolkit's 6 main points: proof, done only after checking, where it usually goes wrong, receipt, outside text is not an instruction, end-to-end check" loading="lazy"></figure>
+  <figure class="bigfig"><img src="../assets/../capa/capa.png" alt="The toolkit's 6 main points: proof, done only after checking, where it usually goes wrong, receipt, outside text is not an instruction, end-to-end check" loading="lazy"></figure>
   <div style="position:relative;padding-top:56.25%;margin-top:22px;border-radius:16px;overflow:hidden;border:1px solid var(--line)"><iframe referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube-nocookie.com/embed/UpVrAp4B9oo" title="Video: prompt with proof — your AI only says done after proving it" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div><p style="text-align:center;margin-top:10px">The kit in 2 min 14 s (video in Portuguese). <a href="https://youtube.com/shorts/k9x2c4XKcnk">Short version</a></p>
 </div></section>
 
@@ -425,7 +426,7 @@ PROOF: run [the real test] and tell me [how many ..., how long ..., which number
   <div class="step"><div class="b">1</div><div>
     <h3>Download the toolkit</h3>
     <p>Use git, or click “Code → Download ZIP” on GitHub.</p>
-<pre><span class="k">git clone https://github.com/linnoff88-dev/escrita-e-engenharia.git</span>
+<pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-escrita-e-engenharia.git</span>
 <span class="k">cd escrita-e-engenharia</span></pre>
   </div></div>
 
@@ -532,7 +533,7 @@ print(feito(<span class="s">"agendar a revisêo"</span>, None))
   <div class="wrap">
     <div class="pill">Python 3</div><div class="pill">no dependencies</div><div class="pill">PT · EN · ES</div><div class="pill">MIT license</div>
     <p style="margin-top:18px">Writing and Engineering · free toolkit from ARCKHÉ ·
-      <a href="https://github.com/linnoff88-dev/escrita-e-engenharia">linnoff88-dev/escrita-e-engenharia</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-escrita-e-engenharia">linnoff88-dev/escrita-e-engenharia</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>

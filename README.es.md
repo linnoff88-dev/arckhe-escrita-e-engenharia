@@ -1,6 +1,6 @@
 # Escritura e Ingeniería — prompt con evidencia
 
-[![Prompt con evidencia](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/
+[![Prompt con evidencia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Este kit enseña a escribir pedidos para la IA (el “prompt”) de una manera q
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
 
 ## Las 8 técnicas de escritura
 
@@ -40,7 +40,7 @@ Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/
 ## Uso rápido
 
 ```bash
-git clone https://github.com/linnoff88-dev/escrita-e-engenharia.git
+git clone https://github.com/linnoff88-dev/arckhe-escrita-e-engenharia.git
 cd escrita-e-engenharia
 python3 -m unittest -q                              # 47 pruebas, OK
 python3 kit/checar_prompt.py exemplos/es/antes.md --idioma es      # nota: 0/8
