@@ -66,4 +66,4 @@ Skill para Claude Code: `cp -r skill/revisar-prompt ~/.claude/skills/`.
 
 ## Licencia
 
-MIT. Kit gratuito de [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Kit gratuito de [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).

@@ -66,4 +66,4 @@ Claude Code skill: `cp -r skill/revisar-prompt ~/.claude/skills/`.
 
 ## License
 
-MIT. Free kit from [ARCKHÉ AI](https://ARCKHÉ AI).
+MIT. Free kit from [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
