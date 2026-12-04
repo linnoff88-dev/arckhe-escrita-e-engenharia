@@ -1,6 +1,6 @@
 # Escritura e Ingeniería — prompt con evidencia
 
-[![Prompt con evidencia](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
+[![Prompt con evidencia](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/guia/)](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

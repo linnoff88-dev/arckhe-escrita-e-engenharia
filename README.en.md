@@ -1,6 +1,6 @@
 # Writing and Engineering — prompt with proof
 
-[![Prompt with proof](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
+[![Prompt with proof](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/guia/)](https://linnoff88-dev.github.io/arckhe-escrita-e-engenharia/
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
